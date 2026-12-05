@@ -4,8 +4,6 @@
 
 A free, mobile-first website for people who are being rushed by a scam — and for the family member they call afterwards. Built solo for **PromptWars × Quad Bengaluru, Problem 2: fighting AI-powered scams in India.**
 
-<img src="assets/img/screenshot-phone.png" alt="Raksha on a 390 pixel phone: red 1930 helpline bar, the headline 'One clear next step, before the scam costs you', and two large buttons" width="300" />
-
 ## The problem
 
 AI has made scams cheaper and more convincing. A cloned voice can sound like a son in trouble. A fake CBI officer can appear on a video call. A lookalike bank page can arrive in the same SMS thread as a real one.
