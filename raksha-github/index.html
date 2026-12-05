@@ -1,0 +1,1252 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Raksha — a clear next step when a scam calls</title>
+    <meta
+      name="description"
+      content="Check a suspicious message, a call, or a bad feeling in under a minute. Raksha is a free, private scam shield for India. Check messages on your device, learn the tricks, and reach the right official helpline."
+    />
+    <meta name="theme-color" content="#bf1d2c" />
+    <meta name="color-scheme" content="light" />
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content="Raksha — spot it. Stop it. Before it costs anything." />
+    <meta
+      property="og:description"
+      content="A mobile-first scam shield for India. Check a message privately, get clear next steps, and know exactly who to call."
+    />
+    <meta property="og:image" content="assets/img/og.png" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml" />
+    <link rel="apple-touch-icon" href="assets/img/apple-touch-icon.png" />
+    <link rel="stylesheet" href="assets/css/styles.css" />
+  </head>
+  <body id="top">
+    <a class="skip-link" href="#main">Skip to main content</a>
+
+    <svg class="icon-sprite" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+      <symbol id="icon-shield" viewBox="0 0 24 24">
+        <path d="M12 3 5 6v5.4c0 4.4 3 8.3 7 9.6 4-1.3 7-5.2 7-9.6V6l-7-3Z" />
+        <path d="m8.8 12 2.1 2.1 4.4-4.5" />
+      </symbol>
+      <symbol id="icon-phone" viewBox="0 0 24 24">
+        <path d="M21.5 16.9v2.6a2 2 0 0 1-2.2 2 19.7 19.7 0 0 1-8.6-3.1 19.4 19.4 0 0 1-6-6A19.7 19.7 0 0 1 1.6 3.8a2 2 0 0 1 2-2.2h2.6a2 2 0 0 1 2 1.7c.1 1 .4 2 .7 2.9a2 2 0 0 1-.5 2.1L7.2 9.5a16 16 0 0 0 6 6l1.2-1.2a2 2 0 0 1 2.1-.5c.9.3 1.9.6 2.9.7a2 2 0 0 1 1.7 2Z" />
+      </symbol>
+      <symbol id="icon-message" viewBox="0 0 24 24">
+        <path d="M21 11.5a8.4 8.4 0 0 1-9 8.4 9.8 9.8 0 0 1-3.8-.8L3 21l1.9-5.2a8.2 8.2 0 0 1-.9-4 8.4 8.4 0 0 1 8.5-8.3 8.4 8.4 0 0 1 8.5 8Z" />
+        <path d="M8.5 10.5h7M8.5 14h4.5" />
+      </symbol>
+      <symbol id="icon-clock" viewBox="0 0 24 24">
+        <circle cx="12" cy="12" r="9" />
+        <path d="M12 7v5l3 2" />
+      </symbol>
+      <symbol id="icon-alert" viewBox="0 0 24 24">
+        <path d="M10.3 3.7 2 18a2 2 0 0 0 1.7 3h16.6a2 2 0 0 0 1.7-3L13.7 3.7a2 2 0 0 0-3.4 0Z" />
+        <path d="M12 9v4M12 17h.01" />
+      </symbol>
+      <symbol id="icon-check" viewBox="0 0 24 24">
+        <path d="m4 12 5 5L20 6" />
+      </symbol>
+      <symbol id="icon-arrow" viewBox="0 0 24 24">
+        <path d="M5 12h14M13 6l6 6-6 6" />
+      </symbol>
+      <symbol id="icon-arrow-left" viewBox="0 0 24 24">
+        <path d="M19 12H5M11 18l-6-6 6-6" />
+      </symbol>
+      <symbol id="icon-chevron" viewBox="0 0 24 24">
+        <path d="m6 9 6 6 6-6" />
+      </symbol>
+      <symbol id="icon-external" viewBox="0 0 24 24">
+        <path d="M14 4h6v6M20 4l-9 9" />
+        <path d="M18 14v5a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1V7a1 1 0 0 1 1-1h5" />
+      </symbol>
+      <symbol id="icon-lock" viewBox="0 0 24 24">
+        <rect x="4" y="10" width="16" height="11" rx="2" />
+        <path d="M8 10V7a4 4 0 0 1 8 0v3M12 14v3" />
+      </symbol>
+      <symbol id="icon-bank" viewBox="0 0 24 24">
+        <path d="m3 9 9-5 9 5M5 9h14M6 9v8M10 9v8M14 9v8M18 9v8M3 20h18" />
+      </symbol>
+      <symbol id="icon-package" viewBox="0 0 24 24">
+        <path d="m12 3 8 4.5v9L12 21l-8-4.5v-9L12 3Z" />
+        <path d="m4 7.5 8 4.5 8-4.5M12 12v9M8 5l8 4.5" />
+      </symbol>
+      <symbol id="icon-briefcase" viewBox="0 0 24 24">
+        <rect x="3" y="7" width="18" height="13" rx="2" />
+        <path d="M8 7V5a2 2 0 0 1 2-2h4a2 2 0 0 1 2 2v2M3 12h18M10 12v2h4v-2" />
+      </symbol>
+      <symbol id="icon-mic" viewBox="0 0 24 24">
+        <rect x="9" y="2" width="6" height="12" rx="3" />
+        <path d="M5 10a7 7 0 0 0 14 0M12 17v5M8 22h8" />
+      </symbol>
+      <symbol id="icon-globe" viewBox="0 0 24 24">
+        <circle cx="12" cy="12" r="9" />
+        <path d="M3 12h18M12 3a15 15 0 0 1 0 18M12 3a15 15 0 0 0 0 18" />
+      </symbol>
+      <symbol id="icon-qr" viewBox="0 0 24 24">
+        <path d="M3 3h6v6H3zM15 3h6v6h-6zM3 15h6v6H3zM15 15h2v2h-2zM19 15h2v2h-2zM15 19h2v2h-2zM19 19h2v2h-2z" />
+      </symbol>
+      <symbol id="icon-headphones" viewBox="0 0 24 24">
+        <path d="M4 14v-2a8 8 0 0 1 16 0v2" />
+        <path d="M4 14h3v6H5a1 1 0 0 1-1-1v-5ZM20 14h-3v6h2a1 1 0 0 0 1-1v-5Z" />
+      </symbol>
+      <symbol id="icon-key" viewBox="0 0 24 24">
+        <circle cx="8" cy="15" r="4" />
+        <path d="m11 12 9-9M17 6l2 2M14 9l2 2" />
+      </symbol>
+      <symbol id="icon-eye" viewBox="0 0 24 24">
+        <path d="M2 12s3.5-7 10-7 10 7 10 7-3.5 7-10 7S2 12 2 12Z" />
+        <circle cx="12" cy="12" r="3" />
+      </symbol>
+      <symbol id="icon-video" viewBox="0 0 24 24">
+        <rect x="3" y="6" width="13" height="12" rx="2" />
+        <path d="m16 10 5-3v10l-5-3" />
+      </symbol>
+      <symbol id="icon-users" viewBox="0 0 24 24">
+        <circle cx="9" cy="8" r="4" />
+        <path d="M2 21a7 7 0 0 1 14 0M16 4.5a4 4 0 0 1 0 7.5M18 15a6 6 0 0 1 4 6" />
+      </symbol>
+      <symbol id="icon-search" viewBox="0 0 24 24">
+        <circle cx="11" cy="11" r="7" />
+        <path d="m20 20-4-4" />
+      </symbol>
+      <symbol id="icon-card" viewBox="0 0 24 24">
+        <rect x="2" y="5" width="20" height="14" rx="2" />
+        <path d="M2 10h20M6 15h4" />
+      </symbol>
+      <symbol id="icon-file" viewBox="0 0 24 24">
+        <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8l-6-6Z" />
+        <path d="M14 2v6h6M8 13h8M8 17h5" />
+      </symbol>
+      <symbol id="icon-spark" viewBox="0 0 24 24">
+        <path d="m12 3 1.6 4.4L18 9l-4.4 1.6L12 15l-1.6-4.4L6 9l4.4-1.6L12 3ZM19 15l.8 2.2L22 18l-2.2.8L19 21l-.8-2.2L16 18l2.2-.8L19 15Z" />
+      </symbol>
+      <symbol id="icon-refresh" viewBox="0 0 24 24">
+        <path d="M20 7v5h-5M4 17v-5h5" />
+        <path d="M6.1 9A7 7 0 0 1 19 7l1 5M4 12l1 5a7 7 0 0 0 12.9-2" />
+      </symbol>
+      <symbol id="icon-x" viewBox="0 0 24 24">
+        <path d="m6 6 12 12M18 6 6 18" />
+      </symbol>
+      <symbol id="icon-send" viewBox="0 0 24 24">
+        <path d="m22 2-7 20-4-9-9-4 20-7Z" />
+        <path d="M22 2 11 13" />
+      </symbol>
+    </svg>
+
+    <a
+      class="sos-bar"
+      href="tel:1930"
+      aria-label="Call 1930 now. India's national cyber fraud helpline. Free and available 24 by 7."
+    >
+      <span class="sos-bar__inner">
+        <span class="sos-bar__left">
+          <span class="sos-bar__icon" aria-hidden="true">
+            <svg class="icon"><use href="#icon-phone"></use></svg>
+          </span>
+          <span class="sos-bar__copy">
+            <strong>In danger right now?</strong>
+            <span>Cyber fraud helpline · Free · 24×7</span>
+          </span>
+        </span>
+        <span class="sos-bar__action">
+          Call 1930
+          <svg class="icon" aria-hidden="true"><use href="#icon-arrow"></use></svg>
+        </span>
+      </span>
+    </a>
+
+    <header class="site-header">
+      <div class="container site-header__inner">
+        <a class="brand" href="#top" aria-label="Raksha home">
+          <span class="brand__mark" aria-hidden="true">
+            <svg class="icon"><use href="#icon-shield"></use></svg>
+          </span>
+          <span class="brand__text">
+            <span class="brand__name">Raksha</span>
+            <span class="brand__tag">scam shield</span>
+          </span>
+        </a>
+
+        <nav class="site-nav" aria-label="Primary">
+          <a href="#on-call">On a call</a>
+          <a href="#message-checker">Check a message</a>
+          <a href="#deepfakes">Deepfakes</a>
+          <a href="#scams">Scam types</a>
+          <a href="#report">Report</a>
+        </nav>
+
+        <a class="button button--small button--ink site-header__cta" href="#message-checker">
+          Check a message
+          <svg class="icon" aria-hidden="true"><use href="#icon-arrow"></use></svg>
+        </a>
+      </div>
+    </header>
+
+    <noscript>
+      <div class="noscript">
+        <div class="container">
+          <strong>The two interactive checks need JavaScript.</strong>
+          Every helpline link and all the scam guidance on this page still work without it.
+        </div>
+      </div>
+    </noscript>
+
+    <main id="main">
+      <section class="hero" aria-labelledby="hero-title">
+        <div class="container hero__grid">
+          <div class="hero__copy">
+            <p class="eyebrow">
+              <span class="eyebrow__dot" aria-hidden="true"></span>
+              Fraud Shield · PromptWars × Quad Bengaluru
+            </p>
+            <h1 id="hero-title">One clear next step, <em>before</em> the scam costs you.</h1>
+            <p class="hero__lede">
+              A scam can sound like the police, your bank, a courier — even someone you love.
+              Raksha helps you spot the pressure, check the message, and act safely in under a minute.
+            </p>
+
+            <div class="hero__actions">
+              <a class="button button--red" href="#on-call">
+                <svg class="icon" aria-hidden="true"><use href="#icon-phone"></use></svg>
+                I'm on a call right now
+              </a>
+              <a class="button button--outline" href="#message-checker">
+                Check a message
+                <svg class="icon" aria-hidden="true"><use href="#icon-arrow"></use></svg>
+              </a>
+            </div>
+
+            <ul class="trust-list" aria-label="Privacy and access">
+              <li><svg class="icon" aria-hidden="true"><use href="#icon-check"></use></svg>No sign-up</li>
+              <li><svg class="icon" aria-hidden="true"><use href="#icon-check"></use></svg>No tracking</li>
+              <li><svg class="icon" aria-hidden="true"><use href="#icon-check"></use></svg>Works on any phone</li>
+            </ul>
+
+            <p class="hero__privacy">
+              <svg class="icon" aria-hidden="true"><use href="#icon-lock"></use></svg>
+              Your message is checked in this browser. It is never uploaded.
+            </p>
+          </div>
+
+          <figure class="hero-demo">
+            <div class="hero-demo__bar">
+              <span class="hero-demo__label">
+                <span class="hero-demo__dot" aria-hidden="true"></span>
+                A message just arrived
+              </span>
+              <span class="hero-demo__source">Unknown number</span>
+            </div>
+            <div class="hero-demo__phone">
+              <p class="demo-message">
+                “CBI officer: Your parcel has illegal items. You are under
+                <mark class="mark mark--critical">digital arrest</mark>.
+                <mark class="mark mark--critical">Do not tell anyone.</mark>
+                Join the video call and
+                <mark class="mark mark--critical">transfer ₹2,00,000</mark> for verification.”
+              </p>
+              <div class="demo-score">
+                <div>
+                  <span class="demo-score__label">Strong scam signals</span>
+                  <span class="demo-score__caption">3 familiar pressure tactics</span>
+                </div>
+                <span class="demo-score__number">92<span>/100</span></span>
+              </div>
+              <ul class="demo-flags" aria-label="Warning signs found">
+                <li>Fake arrest threat</li>
+                <li>Secrecy</li>
+                <li>Money transfer</li>
+              </ul>
+            </div>
+            <figcaption>
+              An illustration, not a real message.
+              <a href="#message-checker">Check your own <span aria-hidden="true">→</span></a>
+            </figcaption>
+          </figure>
+        </div>
+      </section>
+
+      <section id="check" class="section section--sand" aria-labelledby="check-title">
+        <div class="container">
+          <div class="section-head">
+            <div>
+              <p class="eyebrow">
+                <span class="eyebrow__dot" aria-hidden="true"></span>
+                30-second check
+              </p>
+              <h2 id="check-title">Four questions. A clearer next step.</h2>
+            </div>
+            <p class="section-head__lede">
+              You do not need to work out whether it is “really” a scam. Answer four simple
+              questions and we will show you what to do next.
+            </p>
+          </div>
+
+          <div class="check-layout">
+            <div class="check-copy">
+              <p class="check-copy__lead">
+                Scams work by making you feel alone, late, and unsure. Naming the tactic takes
+                some of its power away.
+              </p>
+              <ul class="principle-list">
+                <li>
+                  <span class="principle-list__icon" aria-hidden="true">
+                    <svg class="icon"><use href="#icon-clock"></use></svg>
+                  </span>
+                  <span><strong>No rush.</strong> A real problem can survive ten minutes of checking.</span>
+                </li>
+                <li>
+                  <span class="principle-list__icon" aria-hidden="true">
+                    <svg class="icon"><use href="#icon-users"></use></svg>
+                  </span>
+                  <span><strong>No secrecy.</strong> Tell someone you trust before money or a code moves.</span>
+                </li>
+                <li>
+                  <span class="principle-list__icon" aria-hidden="true">
+                    <svg class="icon"><use href="#icon-phone"></use></svg>
+                  </span>
+                  <span><strong>No number from them.</strong> Call back on a number you already have.</span>
+                </li>
+              </ul>
+              <p class="small-print">
+                This check does not collect or save anything. It is guidance, not a verdict.
+              </p>
+            </div>
+
+            <div class="check-card" data-check>
+              <div class="check-card__top">
+                <span class="check-card__kicker">Private check</span>
+                <span class="check-card__count" data-check-count>Question 1 of 4</span>
+              </div>
+              <div
+                class="progress"
+                role="progressbar"
+                aria-label="Check progress"
+                aria-valuemin="1"
+                aria-valuemax="4"
+                aria-valuenow="1"
+                data-check-progress
+              >
+                <span class="progress__bar" data-check-bar></span>
+              </div>
+
+              <div class="check-question" data-check-question>
+                <h3 data-check-question-text>
+                  Did they ask for money, an OTP, a PIN, a password, or your card details?
+                </h3>
+                <p data-check-hint>Even a small “verification” payment or a refundable deposit counts.</p>
+                <div class="check-answers">
+                  <button class="answer answer--yes" type="button" data-answer="yes">
+                    <svg class="icon" aria-hidden="true"><use href="#icon-alert"></use></svg>
+                    Yes, that happened
+                  </button>
+                  <button class="answer answer--no" type="button" data-answer="no">
+                    No, not this
+                  </button>
+                </div>
+                <button class="text-button" type="button" data-check-back hidden>
+                  <svg class="icon" aria-hidden="true"><use href="#icon-arrow-left"></use></svg>
+                  Go back one question
+                </button>
+              </div>
+
+              <div class="check-result" data-check-result hidden aria-live="polite" tabindex="-1"></div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section id="message-checker" class="section section--ink" aria-labelledby="message-title">
+        <div class="container">
+          <div class="section-head section-head--light">
+            <div>
+              <p class="eyebrow eyebrow--light">
+                <span class="eyebrow__dot" aria-hidden="true"></span>
+                Message checker
+              </p>
+              <h2 id="message-title">Paste it. Check it. Nothing leaves your phone.</h2>
+            </div>
+            <p class="section-head__lede">
+              SMS, WhatsApp, email or a DM. We look for known scam phrases, show you exactly what
+              matched, and tell you what each one means in plain English.
+            </p>
+          </div>
+
+          <div class="checker">
+            <form class="checker__form" data-message-form novalidate>
+              <div class="field-head">
+                <label for="message-input">Paste the full message</label>
+                <span class="privacy-badge">
+                  <svg class="icon" aria-hidden="true"><use href="#icon-lock"></use></svg>
+                  On-device
+                </span>
+              </div>
+              <textarea
+                id="message-input"
+                name="message"
+                data-message-input
+                rows="8"
+                maxlength="5000"
+                spellcheck="false"
+                placeholder="Example: Dear customer, your KYC has expired. Your account will be blocked today. Click here to update…"
+                aria-describedby="message-hint message-count"
+              ></textarea>
+              <div class="field-meta" id="message-hint">
+                <span>Names, numbers and links stay in this browser. Never uploaded.</span>
+                <span id="message-count" data-char-count>0 / 5000</span>
+              </div>
+
+              <div class="checker__actions">
+                <button class="button button--red" type="submit">
+                  <svg class="icon" aria-hidden="true"><use href="#icon-search"></use></svg>
+                  Check the message
+                </button>
+                <button class="button button--ghost-light" type="button" data-clear>
+                  Clear
+                </button>
+              </div>
+
+              <div class="examples">
+                <span class="examples__label">Try a sample</span>
+                <div class="example-chips">
+                  <button type="button" data-example="digital-arrest">Digital arrest</button>
+                  <button type="button" data-example="kyc">KYC block</button>
+                  <button type="button" data-example="courier">Fake courier</button>
+                  <button type="button" data-example="job">Job task</button>
+                  <button type="button" data-example="legit-bank">Legit bank</button>
+                  <button type="button" data-example="legit-delivery">Legit delivery</button>
+                </div>
+              </div>
+            </form>
+
+            <div class="checker__result" data-message-result aria-live="polite" tabindex="-1">
+              <div class="result-placeholder" data-result-placeholder>
+                <span class="result-placeholder__icon" aria-hidden="true">
+                  <svg class="icon"><use href="#icon-message"></use></svg>
+                </span>
+                <h3>Your result will appear here</h3>
+                <p>
+                  The checker looks for pressure, fake authority, money requests, code requests,
+                  remote-access tricks and lookalike links.
+                </p>
+                <p class="result-placeholder__note">
+                  A low score is not a guarantee. A high score is not a legal verdict.
+                </p>
+              </div>
+
+              <div class="result-content" data-result-content hidden>
+                <div class="result-top">
+                  <div
+                    class="score-dial"
+                    data-score-dial
+                    role="img"
+                    aria-label="Risk score"
+                  >
+                    <span class="score-dial__number" data-score>0</span>
+                    <span class="score-dial__out">/100</span>
+                  </div>
+                  <div class="result-top__copy">
+                    <span class="risk-pill" data-band>Signal strength</span>
+                    <h3 data-verdict>Result</h3>
+                    <p data-verdict-body></p>
+                  </div>
+                </div>
+
+                <p class="safe-signals" data-safe-signals hidden></p>
+
+                <div class="flagged-message">
+                  <div class="subhead">
+                    <h4>Your message, with warning signs highlighted</h4>
+                    <span class="key-note">Matches, not proof</span>
+                  </div>
+                  <div class="highlight-box" data-highlighted></div>
+                </div>
+
+                <div class="flags-section">
+                  <h4>What each sign means</h4>
+                  <ul class="flag-list" data-flags></ul>
+                </div>
+
+                <div class="next-steps">
+                  <h4>Do this next</h4>
+                  <ol data-next-steps></ol>
+                </div>
+
+                <div class="plain-explanation">
+                  <div class="plain-explanation__head">
+                    <span class="plain-explanation__label">
+                      <svg class="icon" aria-hidden="true"><use href="#icon-spark"></use></svg>
+                      In plain words
+                    </span>
+                    <button class="text-button text-button--dark" type="button" data-ai-button>
+                      Get an AI version
+                    </button>
+                  </div>
+                  <p data-explanation></p>
+                  <p class="ai-note" data-ai-note>
+                    AI is optional. It receives only the names of the warning types found above —
+                    never your message, name, number or link.
+                  </p>
+                </div>
+
+                <div class="result-footer">
+                  <p>
+                    <strong>Not a verdict.</strong> This is a pattern check, not proof. If money,
+                    a code or remote access was shared, act now.
+                  </p>
+                  <a class="inline-link" href="#report">
+                    Report and recover
+                    <svg class="icon" aria-hidden="true"><use href="#icon-arrow"></use></svg>
+                  </a>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <p class="checker__disclaimer">
+            <svg class="icon" aria-hidden="true"><use href="#icon-shield"></use></svg>
+            The message checker runs entirely in your browser. The optional AI summary sends only
+            warning-type labels, never the message text. There are no accounts, cookies or analytics.
+          </p>
+        </div>
+      </section>
+
+      <section id="on-call" class="section section--emergency" aria-labelledby="on-call-title">
+        <div class="container">
+          <div class="emergency-head">
+            <div>
+              <p class="eyebrow eyebrow--light">
+                <span class="eyebrow__dot" aria-hidden="true"></span>
+                If you are on the call right now
+              </p>
+              <h2 id="on-call-title">You are allowed to hang up.</h2>
+            </div>
+            <div class="emergency-head__side">
+              <p>
+                You do not need proof, permission, or a polite excuse. Ending a call is not rude.
+                It is the safest move you can make.
+              </p>
+              <a class="button button--cream" href="#report">
+                I already shared something
+                <svg class="icon" aria-hidden="true"><use href="#icon-arrow"></use></svg>
+              </a>
+            </div>
+          </div>
+
+          <div class="do-grid">
+            <article class="do-card">
+              <span class="do-card__number">01</span>
+              <span class="do-card__icon" aria-hidden="true">
+                <svg class="icon"><use href="#icon-phone"></use></svg>
+              </span>
+              <h3>Hang up. That is the whole step.</h3>
+              <p>
+                A real official will not punish you for ending a call. Scammers rely on you staying
+                on the line while they tighten the story.
+              </p>
+            </article>
+            <article class="do-card">
+              <span class="do-card__number">02</span>
+              <span class="do-card__icon" aria-hidden="true">
+                <svg class="icon"><use href="#icon-key"></use></svg>
+              </span>
+              <h3>Never share an OTP, PIN, password or screen.</h3>
+              <p>
+                No real bank, police officer or company needs them. Not to “verify” you, not to
+                reverse a payment, not to close a case.
+              </p>
+            </article>
+            <article class="do-card">
+              <span class="do-card__number">03</span>
+              <span class="do-card__icon" aria-hidden="true">
+                <svg class="icon"><use href="#icon-shield"></use></svg>
+              </span>
+              <h3>No real official demands payment or secrecy.</h3>
+              <p>
+                Not by UPI, gift card, crypto or a “verification” transfer. Not by keeping it from
+                your family. Those are the two strongest tells.
+              </p>
+            </article>
+            <article class="do-card">
+              <span class="do-card__number">04</span>
+              <span class="do-card__icon" aria-hidden="true">
+                <svg class="icon"><use href="#icon-search"></use></svg>
+              </span>
+              <h3>Verify on a number you already have.</h3>
+              <p>
+                The number on the back of your card, your bank's official app, or 1930. Never the
+                number they gave you.
+              </p>
+            </article>
+          </div>
+
+          <div class="on-call-bottom">
+            <div class="script-card">
+              <span class="script-card__label">Say this, then hang up</span>
+              <blockquote>
+                “I am ending this call. I will contact my bank or the police directly on a number I
+                already have.”
+              </blockquote>
+              <p>Do not explain, argue, or wait for permission.</p>
+            </div>
+            <div class="dont-card">
+              <h3>While the call is live, do not:</h3>
+              <ul>
+                <li>Install AnyDesk, TeamViewer or any app they suggest.</li>
+                <li>Scan a QR code to “receive” money or a refund.</li>
+                <li>Trust a caller ID, a uniform, or a face on video.</li>
+                <li>Stay on the line while you check with your bank.</li>
+              </ul>
+            </div>
+          </div>
+
+          <p class="emergency-foot">
+            Already shared a code or sent money?
+            <a href="tel:1930">Call 1930 now</a> and call your bank. Do not wait for the call to end.
+          </p>
+        </div>
+      </section>
+
+      <section id="deepfakes" class="section section--deepfake" aria-labelledby="deepfake-title">
+        <div class="container">
+          <div class="section-head">
+            <div>
+              <p class="eyebrow">
+                <span class="eyebrow__dot" aria-hidden="true"></span>
+                Cloned voices &amp; fake faces
+              </p>
+              <h2 id="deepfake-title">A familiar voice is not a person.</h2>
+            </div>
+            <p class="section-head__lede">
+              AI can copy a voice from a few seconds of public audio, or put a familiar face on a
+              video call. The story is designed to make you skip the one check that works.
+            </p>
+          </div>
+
+          <div class="deepfake-intro">
+            <div class="clone-steps">
+              <h3 class="mini-heading">How a voice clone happens</h3>
+              <ol>
+                <li>
+                  <span class="clone-steps__num">1</span>
+                  <div>
+                    <h4>A few seconds is enough</h4>
+                    <p>A public reel, voice note or voicemail can give an AI model the sound of a voice.</p>
+                  </div>
+                </li>
+                <li>
+                  <span class="clone-steps__num">2</span>
+                  <div>
+                    <h4>The copy learns the pattern</h4>
+                    <p>Tone, pauses and accent are copied. A bad phone line hides the small mistakes.</p>
+                  </div>
+                </li>
+                <li>
+                  <span class="clone-steps__num">3</span>
+                  <div>
+                    <h4>The call arrives from a new number</h4>
+                    <p>The story is urgent — an accident, an arrest, a hospital. The ask for money comes fast.</p>
+                  </div>
+                </li>
+              </ol>
+            </div>
+
+            <aside class="code-card">
+              <span class="code-card__kicker">A five-minute family plan</span>
+              <h3>Agree on a code word.</h3>
+              <p class="code-card__lede">
+                Pick a word that is not in a social media post or a shared photo album. Ask for it
+                before money is mentioned.
+              </p>
+              <div class="code-example">
+                <span>“What's our code word?”</span>
+              </div>
+              <ul>
+                <li>If the word is wrong or avoided, hang up.</li>
+                <li>Call back on the saved number, not the new one.</li>
+                <li>Call another family member to confirm the emergency.</li>
+              </ul>
+              <p class="code-card__foot">Agree on one tonight. Test it before you need it.</p>
+            </aside>
+          </div>
+
+          <div class="sign-grid">
+            <article class="sign-card">
+              <div class="sign-card__head">
+                <span class="icon-chip icon-chip--red" aria-hidden="true">
+                  <svg class="icon"><use href="#icon-mic"></use></svg>
+                </span>
+                <h3>On a voice call</h3>
+              </div>
+              <ul>
+                <li>The voice is flat, too fast, or pauses in strange places.</li>
+                <li>They avoid the family code word, or say they forgot it.</li>
+                <li>The background noise does not match the story.</li>
+                <li>They insist the old number is dead and cannot be called back.</li>
+                <li>They ask you to keep the emergency from the rest of the family.</li>
+              </ul>
+            </article>
+            <article class="sign-card">
+              <div class="sign-card__head">
+                <span class="icon-chip icon-chip--teal" aria-hidden="true">
+                  <svg class="icon"><use href="#icon-video"></use></svg>
+                </span>
+                <h3>On a video call</h3>
+              </div>
+              <ul>
+                <li>Lips and audio are slightly out of sync.</li>
+                <li>Blinking, teeth, ears or hands look wrong.</li>
+                <li>The face freezes or blurs around the edges.</li>
+                <li>They refuse to turn their head, wave, or touch their face.</li>
+                <li>Light and shadows do not move naturally with them.</li>
+              </ul>
+            </article>
+          </div>
+
+          <div class="deepfake-action">
+            <div>
+              <span class="eyebrow eyebrow--light">If it feels wrong</span>
+              <h3>Stop the call. Then verify.</h3>
+            </div>
+            <div class="deepfake-action__steps">
+              <span><strong>1.</strong> Hang up.</span>
+              <span><strong>2.</strong> Call back on the saved number.</span>
+              <span><strong>3.</strong> Ask for the code word.</span>
+              <span><strong>4.</strong> Call another family member.</span>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section id="scams" class="section section--sand" aria-labelledby="scams-title">
+        <div class="container">
+          <div class="section-head">
+            <div>
+              <p class="eyebrow">
+                <span class="eyebrow__dot" aria-hidden="true"></span>
+                Know the scripts
+              </p>
+              <h2 id="scams-title">Seven scams. One pattern.</h2>
+            </div>
+            <p class="section-head__lede">
+              Most fraud follows the same shape: reach you, hook you with fear or trust, then ask
+              for money or a code while rushing you into secrecy.
+            </p>
+          </div>
+
+          <div class="scam-pattern" aria-label="The common scam pattern">
+            <span>Approach</span>
+            <span aria-hidden="true">→</span>
+            <span>Hook</span>
+            <span aria-hidden="true">→</span>
+            <span>Money or code</span>
+            <span aria-hidden="true">→</span>
+            <span>Rush &amp; secrecy</span>
+          </div>
+
+          <div class="scam-grid">
+            <details class="scam-card">
+              <summary>
+                <span class="icon-chip icon-chip--red" aria-hidden="true">
+                  <svg class="icon"><use href="#icon-shield"></use></svg>
+                </span>
+                <span class="scam-card__summary">
+                  <span class="scam-card__eyebrow">Fake police · CBI · Customs</span>
+                  <span class="scam-card__title">Digital arrest</span>
+                  <span class="scam-card__one-line">A video call, a fake case, and a demand to pay to avoid arrest.</span>
+                </span>
+                <span class="scam-card__toggle" aria-hidden="true">
+                  <svg class="icon"><use href="#icon-chevron"></use></svg>
+                </span>
+              </summary>
+              <div class="scam-card__body">
+                <div>
+                  <h4>How it works</h4>
+                  <p>
+                    A caller claims to be police, CBI, customs or a court. They say a parcel or bank
+                    account is linked to a crime, put you on a video call, and threaten arrest unless
+                    you pay for “verification” or share your account details.
+                  </p>
+                </div>
+                <div>
+                  <h4>Red flags</h4>
+                  <ul>
+                    <li>Arrest, a case, or a warrant discussed over phone or video.</li>
+                    <li>“Do not tell anyone” or “stay on the call”.</li>
+                    <li>A transfer to a “government account” or a “verification” fee.</li>
+                    <li>A uniform, ID card, or court letter shown on video.</li>
+                  </ul>
+                </div>
+                <div>
+                  <h4>What to do</h4>
+                  <ul>
+                    <li>Hang up. Do not pay or share documents.</li>
+                    <li>Call 1930 and report at cybercrime.gov.in.</li>
+                    <li>Verify any case through the agency on a number you find yourself.</li>
+                  </ul>
+                </div>
+              </div>
+            </details>
+
+            <details class="scam-card">
+              <summary>
+                <span class="icon-chip icon-chip--orange" aria-hidden="true">
+                  <svg class="icon"><use href="#icon-bank"></use></svg>
+                </span>
+                <span class="scam-card__summary">
+                  <span class="scam-card__eyebrow">Bank · KYC · Card</span>
+                  <span class="scam-card__title">KYC and account block</span>
+                  <span class="scam-card__one-line">A deadline, a link, and a request for the codes that protect your money.</span>
+                </span>
+                <span class="scam-card__toggle" aria-hidden="true">
+                  <svg class="icon"><use href="#icon-chevron"></use></svg>
+                </span>
+              </summary>
+              <div class="scam-card__body">
+                <div>
+                  <h4>How it works</h4>
+                  <p>
+                    A text or call says your KYC has expired or your account will be blocked. A link
+                    leads to a lookalike bank page that asks for your card number, net-banking
+                    password, OTP or PIN.
+                  </p>
+                </div>
+                <div>
+                  <h4>Red flags</h4>
+                  <ul>
+                    <li>A link in an SMS or WhatsApp message about your account.</li>
+                    <li>A 24-hour block deadline.</li>
+                    <li>Any request for an OTP, PIN, password or CVV.</li>
+                    <li>A bank name with a small spelling change in the address.</li>
+                  </ul>
+                </div>
+                <div>
+                  <h4>What to do</h4>
+                  <ul>
+                    <li>Open your bank's official app or visit a branch.</li>
+                    <li>Never update KYC through a message link.</li>
+                    <li>Call the number on the back of your card.</li>
+                  </ul>
+                </div>
+              </div>
+            </details>
+
+            <details class="scam-card">
+              <summary>
+                <span class="icon-chip icon-chip--teal" aria-hidden="true">
+                  <svg class="icon"><use href="#icon-package"></use></svg>
+                </span>
+                <span class="scam-card__summary">
+                  <span class="scam-card__eyebrow">Courier · Customs · Parcel</span>
+                  <span class="scam-card__title">The parcel that isn't yours</span>
+                  <span class="scam-card__one-line">A seized parcel, illegal items, and a small fee that becomes a big loss.</span>
+                </span>
+                <span class="scam-card__toggle" aria-hidden="true">
+                  <svg class="icon"><use href="#icon-chevron"></use></svg>
+                </span>
+              </summary>
+              <div class="scam-card__body">
+                <div>
+                  <h4>How it works</h4>
+                  <p>
+                    A message claims to be from FedEx, India Post, DHL or customs. A parcel in your
+                    name has illegal items or an incomplete address. Pay a “clearance” or “redelivery”
+                    fee, or call a fake officer who escalates the threat.
+                  </p>
+                </div>
+                <div>
+                  <h4>Red flags</h4>
+                  <ul>
+                    <li>A parcel you never sent or expected.</li>
+                    <li>Drugs, illegal goods, or a “customs case”.</li>
+                    <li>A small fee, QR code, or UPI ID in the message.</li>
+                    <li>A phone number or link instead of the official app.</li>
+                  </ul>
+                </div>
+                <div>
+                  <h4>What to do</h4>
+                  <ul>
+                    <li>Track only inside the official courier app or website.</li>
+                    <li>Do not pay a clearance or redelivery fee by link.</li>
+                    <li>Report the message on Chakshu at sancharsaathi.gov.in.</li>
+                  </ul>
+                </div>
+              </div>
+            </details>
+
+            <details class="scam-card">
+              <summary>
+                <span class="icon-chip icon-chip--yellow" aria-hidden="true">
+                  <svg class="icon"><use href="#icon-briefcase"></use></svg>
+                </span>
+                <span class="scam-card__summary">
+                  <span class="scam-card__eyebrow">Jobs · Tasks · Trading</span>
+                  <span class="scam-card__title">Easy money that asks you to pay</span>
+                  <span class="scam-card__one-line">Small payouts build trust. Then a deposit unlocks a bigger “task”.</span>
+                </span>
+                <span class="scam-card__toggle" aria-hidden="true">
+                  <svg class="icon"><use href="#icon-chevron"></use></svg>
+                </span>
+              </summary>
+              <div class="scam-card__body">
+                <div>
+                  <h4>How it works</h4>
+                  <p>
+                    A Telegram or WhatsApp contact offers work-from-home tasks, video likes or a
+                    trading “plan”. The first small payouts feel real. Then you must deposit money to
+                    unlock more work, or invest in an app that shows fake profits.
+                  </p>
+                </div>
+                <div>
+                  <h4>Red flags</h4>
+                  <ul>
+                    <li>You have to pay to get work or unlock tasks.</li>
+                    <li>“Guaranteed” daily returns or a fixed profit.</li>
+                    <li>A group admin, a new app, or a crypto wallet.</li>
+                    <li>Pressure to deposit more to withdraw your earnings.</li>
+                  </ul>
+                </div>
+                <div>
+                  <h4>What to do</h4>
+                  <ul>
+                    <li>Do not pay a joining fee, deposit, or “tax”.</li>
+                    <li>Leave the group and block the sender.</li>
+                    <li>Check any investment entity with SEBI before sending money.</li>
+                  </ul>
+                </div>
+              </div>
+            </details>
+
+            <details class="scam-card">
+              <summary>
+                <span class="icon-chip icon-chip--red" aria-hidden="true">
+                  <svg class="icon"><use href="#icon-mic"></use></svg>
+                </span>
+                <span class="scam-card__summary">
+                  <span class="scam-card__eyebrow">Cloned voice · Fake video</span>
+                  <span class="scam-card__title">A family emergency that isn't</span>
+                  <span class="scam-card__one-line">Someone who sounds like family needs money now — from a new number.</span>
+                </span>
+                <span class="scam-card__toggle" aria-hidden="true">
+                  <svg class="icon"><use href="#icon-chevron"></use></svg>
+                </span>
+              </summary>
+              <div class="scam-card__body">
+                <div>
+                  <h4>How it works</h4>
+                  <p>
+                    A scammer copies a voice from public audio, or uses a face on a video call, then
+                    invents an accident, arrest or hospital emergency. A new number and a “don't tell
+                    anyone” instruction keep you from checking.
+                  </p>
+                </div>
+                <div>
+                  <h4>Red flags</h4>
+                  <ul>
+                    <li>A new number, an emergency, and an urgent transfer.</li>
+                    <li>They cannot be called back on the old number.</li>
+                    <li>They avoid your family code word.</li>
+                    <li>Payment is requested by UPI, gift card or crypto.</li>
+                  </ul>
+                </div>
+                <div>
+                  <h4>What to do</h4>
+                  <ul>
+                    <li>Hang up and call the saved number.</li>
+                    <li>Ask for the code word and call another family member.</li>
+                    <li>If money was sent, call 1930 and your bank now.</li>
+                  </ul>
+                </div>
+              </div>
+            </details>
+
+            <details class="scam-card">
+              <summary>
+                <span class="icon-chip icon-chip--orange" aria-hidden="true">
+                  <svg class="icon"><use href="#icon-globe"></use></svg>
+                </span>
+                <span class="scam-card__summary">
+                  <span class="scam-card__eyebrow">Fake sites · Search ads</span>
+                  <span class="scam-card__title">The website that looks official</span>
+                  <span class="scam-card__one-line">A paid ad, a tiny spelling change, and a page that asks for everything.</span>
+                </span>
+                <span class="scam-card__toggle" aria-hidden="true">
+                  <svg class="icon"><use href="#icon-chevron"></use></svg>
+                </span>
+              </summary>
+              <div class="scam-card__body">
+                <div>
+                  <h4>How it works</h4>
+                  <p>
+                    A scammer buys an ad or copies a bank, airline, courier or customer-care page.
+                    The fake page collects login details, card numbers or OTPs, or charges a
+                    “processing fee” for a refund that never arrives.
+                  </p>
+                </div>
+                <div>
+                  <h4>Red flags</h4>
+                  <ul>
+                    <li>An odd address, extra words, or a different ending.</li>
+                    <li>The page asks for an OTP, PIN or password.</li>
+                    <li>A refund needs a “processing fee” or a QR scan.</li>
+                    <li>A customer-care number from a search ad or social post.</li>
+                  </ul>
+                </div>
+                <div>
+                  <h4>What to do</h4>
+                  <ul>
+                    <li>Type the official address yourself or use the official app.</li>
+                    <li>Do not enter codes or card details on a page from a link.</li>
+                    <li>Report the ad and the site to the platform and cybercrime.gov.in.</li>
+                  </ul>
+                </div>
+              </div>
+            </details>
+
+            <details class="scam-card">
+              <summary>
+                <span class="icon-chip icon-chip--teal" aria-hidden="true">
+                  <svg class="icon"><use href="#icon-qr"></use></svg>
+                </span>
+                <span class="scam-card__summary">
+                  <span class="scam-card__eyebrow">QR codes · Screen sharing</span>
+                  <span class="scam-card__title">Scan this to “receive” money</span>
+                  <span class="scam-card__one-line">A QR or a screen share can hand a stranger control of your account.</span>
+                </span>
+                <span class="scam-card__toggle" aria-hidden="true">
+                  <svg class="icon"><use href="#icon-chevron"></use></svg>
+                </span>
+              </summary>
+              <div class="scam-card__body">
+                <div>
+                  <h4>How it works</h4>
+                  <p>
+                    A caller says you will receive a refund and sends a QR code or a collect request.
+                    Scanning or approving it sends money instead. Or they ask you to install AnyDesk or
+                    TeamViewer and share your screen, then read your OTPs and move money.
+                  </p>
+                </div>
+                <div>
+                  <h4>Red flags</h4>
+                  <ul>
+                    <li>“Scan this QR to receive money.”</li>
+                    <li>“Enter your UPI PIN to accept a refund.”</li>
+                    <li>Install AnyDesk, TeamViewer or QuickSupport.</li>
+                    <li>Share a 9-digit code or your screen with a “technician”.</li>
+                  </ul>
+                </div>
+                <div>
+                  <h4>What to do</h4>
+                  <ul>
+                    <li>Never scan a QR or enter a PIN to receive money.</li>
+                    <li>Reject collect requests you did not expect.</li>
+                    <li>Uninstall remote apps, then call your bank and 1930.</li>
+                  </ul>
+                </div>
+              </div>
+            </details>
+          </div>
+        </div>
+      </section>
+
+      <section id="report" class="section section--report" aria-labelledby="report-title">
+        <div class="container">
+          <div class="section-head">
+            <div>
+              <p class="eyebrow">
+                <span class="eyebrow__dot" aria-hidden="true"></span>
+                Report &amp; recover
+              </p>
+              <h2 id="report-title">The first hour matters. Use the official route.</h2>
+            </div>
+            <p class="section-head__lede">
+              Do not search for a helpline and call the first number you see. Search ads can be
+              fake. Use the links and numbers below, or type the address yourself.
+            </p>
+          </div>
+
+          <div class="report-cards">
+            <a class="report-card report-card--red" href="tel:1930">
+              <span class="report-card__icon" aria-hidden="true">
+                <svg class="icon"><use href="#icon-phone"></use></svg>
+              </span>
+              <span class="report-card__kicker">Call · Free · 24×7</span>
+              <span class="report-card__title">1930</span>
+              <span class="report-card__desc">India's national cyber-fraud helpline. Call as soon as money or a code has gone.</span>
+              <span class="report-card__link">Tap to call <svg class="icon" aria-hidden="true"><use href="#icon-arrow"></use></svg></span>
+            </a>
+
+            <a
+              class="report-card"
+              href="https://cybercrime.gov.in"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              <span class="report-card__icon" aria-hidden="true">
+                <svg class="icon"><use href="#icon-file"></use></svg>
+              </span>
+              <span class="report-card__kicker">Official portal</span>
+              <span class="report-card__title">cybercrime.gov.in</span>
+              <span class="report-card__desc">File a cybercrime complaint. Keep the acknowledgement number.</span>
+              <span class="report-card__link">
+                Open portal
+                <svg class="icon" aria-hidden="true"><use href="#icon-external"></use></svg>
+                <span class="sr-only">(opens in a new tab)</span>
+              </span>
+            </a>
+
+            <a
+              class="report-card"
+              href="https://sancharsaathi.gov.in/sfc/"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              <span class="report-card__icon" aria-hidden="true">
+                <svg class="icon"><use href="#icon-message"></use></svg>
+              </span>
+              <span class="report-card__kicker">Chakshu · Sanchar Saathi</span>
+              <span class="report-card__title">Report the number or message</span>
+              <span class="report-card__desc">Flag a suspected fraud call, SMS or WhatsApp message to the telecom portal.</span>
+              <span class="report-card__link">
+                Open Chakshu
+                <svg class="icon" aria-hidden="true"><use href="#icon-external"></use></svg>
+                <span class="sr-only">(opens in a new tab)</span>
+              </span>
+            </a>
+
+            <div class="report-card report-card--bank">
+              <span class="report-card__icon" aria-hidden="true">
+                <svg class="icon"><use href="#icon-card"></use></svg>
+              </span>
+              <span class="report-card__kicker">Your bank</span>
+              <span class="report-card__title">Call the number on your card</span>
+              <span class="report-card__desc">Ask to freeze the card or account and dispute the transaction. Do not call a number from the scam message.</span>
+              <span class="report-card__link">Have your card and transaction details ready</span>
+            </div>
+          </div>
+
+          <div class="recover-grid">
+            <div class="timeline">
+              <h3 class="mini-heading">A simple order of events</h3>
+              <ol>
+                <li>
+                  <span class="timeline__dot" aria-hidden="true"></span>
+                  <div>
+                    <h4>Right now</h4>
+                    <p>Stop contact. Do not send more money or codes. Take screenshots of the messages and note the transaction IDs.</p>
+                  </div>
+                </li>
+                <li>
+                  <span class="timeline__dot" aria-hidden="true"></span>
+                  <div>
+                    <h4>In the first hour</h4>
+                    <p>Call your bank to freeze the card or account, then call 1930. The sooner a fraudulent transaction is reported, the better the chance it can be stopped.</p>
+                  </div>
+                </li>
+                <li>
+                  <span class="timeline__dot" aria-hidden="true"></span>
+                  <div>
+                    <h4>Same day</h4>
+                    <p>File the complaint at cybercrime.gov.in. Report the number or message on Chakshu. Save every acknowledgement number.</p>
+                  </div>
+                </li>
+                <li>
+                  <span class="timeline__dot" aria-hidden="true"></span>
+                  <div>
+                    <h4>After</h4>
+                    <p>Change reused passwords, turn on two-step verification, and tell someone you trust. Watch your accounts for unusual activity.</p>
+                  </div>
+                </li>
+              </ol>
+            </div>
+
+            <aside class="verify-card">
+              <span class="verify-card__kicker">Verify before you trust</span>
+              <h3>Scammers buy search ads, not just phone numbers.</h3>
+              <p>
+                A helpline shown in a search result or social post can be fake. Type
+                <strong>cybercrime.gov.in</strong> or <strong>sancharsaathi.gov.in</strong> yourself.
+                For 1930, dial the number — do not ask someone to connect you.
+              </p>
+              <ul>
+                <li>No genuine helpline charges a fee to file a complaint.</li>
+                <li>No “recovery agent” can guarantee your money back for an upfront payment.</li>
+                <li>Do not share your OTP or PIN with anyone who calls you, even if they say they are helping.</li>
+              </ul>
+              <p class="verify-card__note">
+                These links point to official Government of India portals. Always check the address
+                before you enter personal details.
+              </p>
+            </aside>
+          </div>
+
+          <div class="after-card">
+            <div>
+              <span class="eyebrow eyebrow--light">If you call 1930</span>
+              <h3>What to have ready</h3>
+            </div>
+            <ul>
+              <li>The phone number or message that reached you</li>
+              <li>The transaction ID, amount and time, if money moved</li>
+              <li>Your bank and card details — not the OTP or PIN</li>
+              <li>Screenshots, call logs and the scam website address</li>
+            </ul>
+            <p>Stay on the line. Ask for the complaint or acknowledgement number.</p>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container footer__grid">
+        <div class="footer__brand">
+          <a class="brand brand--light" href="#top" aria-label="Raksha home">
+            <span class="brand__mark" aria-hidden="true">
+              <svg class="icon"><use href="#icon-shield"></use></svg>
+            </span>
+            <span class="brand__text">
+              <span class="brand__name">Raksha</span>
+              <span class="brand__tag">scam shield</span>
+            </span>
+          </a>
+          <p>
+            A public-good prototype built for PromptWars × Quad Bengaluru, Problem 2:
+            fighting AI-powered scams in India.
+          </p>
+          <p class="footer__privacy">
+            <svg class="icon" aria-hidden="true"><use href="#icon-lock"></use></svg>
+            No accounts. No cookies. No analytics. No message storage.
+          </p>
+        </div>
+
+        <div class="footer__col">
+          <h2>Help now</h2>
+          <a href="tel:1930">1930 · cyber fraud helpline</a>
+          <a href="https://cybercrime.gov.in" target="_blank" rel="noopener noreferrer">cybercrime.gov.in</a>
+          <a href="https://sancharsaathi.gov.in/sfc/" target="_blank" rel="noopener noreferrer">Chakshu · Sanchar Saathi</a>
+          <a href="#report">What to do after a scam</a>
+        </div>
+
+        <div class="footer__col">
+          <h2>On this page</h2>
+          <a href="#check">30-second check</a>
+          <a href="#message-checker">Message checker</a>
+          <a href="#on-call">If you're on a call</a>
+          <a href="#deepfakes">Cloned voices</a>
+          <a href="#scams">Scam types</a>
+        </div>
+      </div>
+
+      <div class="container footer__bottom">
+        <p>
+          Guidance, not legal or financial advice. No tool can promise certainty. If you are in
+          immediate danger, call 112.
+        </p>
+        <p>Made in Bengaluru · 2026</p>
+      </div>
+    </footer>
+
+    <script type="module" src="assets/js/app.js"></script>
+  </body>
+</html>

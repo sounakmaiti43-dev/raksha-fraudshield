@@ -1,0 +1,15 @@
+{
+  "name": "raksha-scam-shield",
+  "version": "1.0.0",
+  "private": true,
+  "description": "A mobile-first scam shield for India: 30-second check, private message checker, call mode, deepfake guidance and official recovery routes.",
+  "type": "module",
+  "scripts": {
+    "start": "python3 -m http.server 4173",
+    "test": "node --test tests/",
+    "check": "node --check assets/js/app.js && node --check assets/js/scam-engine.js && node --check netlify/functions/explain.mjs"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}

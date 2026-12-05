@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64" role="img" aria-label="Raksha shield">
+  <rect width="64" height="64" rx="15" fill="#bf1d2c"/>
+  <path d="M32 12 17 18.5v12.2C17 41 23.6 49.5 32 52.5c8.4-3 15-11.5 15-21.8V18.5L32 12Z" fill="#fff8ed"/>
+  <path d="m24.2 31.8 5.5 5.5L41 25.2" fill="none" stroke="#bf1d2c" stroke-linecap="round" stroke-linejoin="round" stroke-width="4"/>
+</svg>
